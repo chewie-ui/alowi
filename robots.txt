@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /compte/
+Disallow: /admin/
+Disallow: /webhooks/
+Allow: /compte/inscription.php
+Allow: /compte/connexion.php
+
+Sitemap: https://alowi.be/sitemap.xml
